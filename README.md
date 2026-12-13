@@ -1,8 +1,12 @@
 # Hi, I'm Md Maaab Alam 👋
 
-**QA Automation Engineer** with 4+ years of experience in test automation across UI, API and desktop applications. I build maintainable automation frameworks and focus on reliable, fast regression suites.
+**Senior Quality Engineer** with 4+ years of experience in test automation across UI, API and desktop applications. I build maintainable automation frameworks and focus on reliable, fast regression suites.
 
-📍 Varanasi, India · 💼 https://www.linkedin.com/in/md-maaab-alam-449a19436 · ✉️ maaabalam123@gmail.com
+📍 Varanasi, India
+
+[<img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn">](https://www.linkedin.com/in/md-maaab-alam-449a19436)&nbsp;&nbsp;
+[<img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail">](mailto:maaabalam123@gmail.com)&nbsp;&nbsp;
+[<img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub">](https://github.com/maaabalam)
 
 ---
 
@@ -74,4 +78,7 @@ Selenium WebDriver framework in **Java** with Page Object Model.
 
 ## Get in touch
 
-Open to QA automation roles. Reach me on [https://www.linkedin.com/in/md-maaab-alam-449a19436] or at [maaabalam123@gmail.com].
+Open to QA automation roles.
+
+[<img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn">](https://www.linkedin.com/in/md-maaab-alam-449a19436)&nbsp;&nbsp;
+[<img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail">](mailto:maaabalam123@gmail.com)
